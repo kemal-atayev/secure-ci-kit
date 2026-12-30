@@ -8,7 +8,7 @@ Thanks for helping! Bug reports, false-positive reports, docs fixes and new feat
 - **Vulnerability in the kit itself:** do not open a public issue. See [SECURITY.md](SECURITY.md).
 - **Idea:** open an issue first for anything bigger than a small fix, so we can agree on the approach before you write code.
 
-Good places to start are issues labelled [`good first issue`](https://github.com/Kemalstudio/secure-ci-kit/labels/good%20first%20issue) and the [Roadmap](README.md#roadmap).
+Good places to start are issues labelled [`good first issue`](https://github.com/kemal-atayev/secure-ci-kit/labels/good%20first%20issue) and the [Roadmap](README.md#roadmap).
 
 ## How the repository is laid out
 

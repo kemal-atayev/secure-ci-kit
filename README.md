@@ -1,6 +1,6 @@
 # secure-ci-kit
 
-[![Self-test](https://github.com/Kemalstudio/secure-ci-kit/actions/workflows/self-test.yml/badge.svg)](https://github.com/Kemalstudio/secure-ci-kit/actions/workflows/self-test.yml)
+[![Self-test](https://github.com/kemal-atayev/secure-ci-kit/actions/workflows/self-test.yml/badge.svg)](https://github.com/kemal-atayev/secure-ci-kit/actions/workflows/self-test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A reusable GitHub Actions workflow that adds a **DevSecOps security gate** to any repository with a few lines of YAML.
@@ -10,7 +10,7 @@ It checks your code for leaked secrets, insecure code, vulnerable dependencies, 
 ```yaml
 jobs:
   security:
-    uses: Kemalstudio/secure-ci-kit/.github/workflows/scan.yml@v0.1.0
+    uses: kemal-atayev/secure-ci-kit/.github/workflows/scan.yml@v0.1.0
     permissions:
       contents: read
       actions: read
@@ -95,7 +95,7 @@ on:
 
 jobs:
   security:
-    uses: Kemalstudio/secure-ci-kit/.github/workflows/scan.yml@v0.1.0
+    uses: kemal-atayev/secure-ci-kit/.github/workflows/scan.yml@v0.1.0
     permissions:
       contents: read
       actions: read
@@ -107,7 +107,7 @@ jobs:
 ```yaml
 jobs:
   security:
-    uses: Kemalstudio/secure-ci-kit/.github/workflows/scan.yml@v0.1.0
+    uses: kemal-atayev/secure-ci-kit/.github/workflows/scan.yml@v0.1.0
     permissions:
       contents: read
       actions: read
@@ -187,7 +187,7 @@ docker run --rm -v "$PWD:/src" -w /src bridgecrew/checkov:3.3.30 -d . --quiet --
 
 ## Contributing
 
-Bug reports, false-positive reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Issues labelled [`good first issue`](https://github.com/Kemalstudio/secure-ci-kit/labels/good%20first%20issue) are a good place to start.
+Bug reports, false-positive reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Issues labelled [`good first issue`](https://github.com/kemal-atayev/secure-ci-kit/labels/good%20first%20issue) are a good place to start.
 
 If the kit saved you some work, a ⭐ helps other people find it.
 

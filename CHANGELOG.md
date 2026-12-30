@@ -19,5 +19,5 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ### Fixed
 - `secure-app` image no longer ships pip. Its vendored urllib3, msgpack and setuptools carried five HIGH CVEs that made the self-test fail.
 
-[Unreleased]: https://github.com/Kemalstudio/secure-ci-kit/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Kemalstudio/secure-ci-kit/releases/tag/v0.1.0
+[Unreleased]: https://github.com/kemal-atayev/secure-ci-kit/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/kemal-atayev/secure-ci-kit/releases/tag/v0.1.0
